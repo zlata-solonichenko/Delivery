@@ -1,0 +1,6 @@
+@External.Api_HostAddress = http://localhost:5003
+
+GET {{External.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
